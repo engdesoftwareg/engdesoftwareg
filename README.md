@@ -15,7 +15,7 @@ No estágio, automatizo tarefas repetitivas no ambiente Windows: integrar planil
 
 **[calopsita-browser](https://github.com/engdesoftwareg/calopsita-browser)** — navegador Android em Expo e React Native: abas, WebView integrada, favoritos, histórico e temas. Dados de navegação não saem do aparelho.
 
-**[chatminig](https://github.com/engdesoftwareg/chatminig)** — chat com IA em JavaScript puro: autenticação via Supabase, Edge Functions com function-calling e resposta em áudio.
+**[chatminig](https://github.com/engdesoftwareg/chatminig)** — chat com IA em JavaScript puro: autenticação via Supabase, Edge Functions com function-calling e resposta em áudio. Escrever os testes da camada que renderiza a resposta do modelo revelou um XSS real — URL de link fechava o atributo `href` e injetava evento. Corrigido, com teste de regressão.
 🔗 **[Demonstração ao vivo](https://engdesoftwareg.github.io/chatminig/)**
 
 ### Tecnologias
